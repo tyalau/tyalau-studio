@@ -21,25 +21,25 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/icons": "5.2.2",
+    "@sanity/icons": "5.4.1",
     "@sanity/vision": "^6.23.0",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",
     "sanity": "^6.28.1",
-    "styled-components": "^6.1.18"
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.3",
-    "@commitlint/config-conventional": "^21.2.3",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@tyalau/eslint-config": "0.1.0-beta.0",
     "@tyalau/prettier-config": "0.1.0-beta.1",
     "@tyalau/typescript-config": "0.1.0-beta.0",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.2.14",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "eslint": "^9.39.5",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.8",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2",
     "typescript": "^6.0.3"
   },
   "prettier": "@tyalau/prettier-config",
