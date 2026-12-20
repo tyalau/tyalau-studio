@@ -22,6 +22,7 @@ export const techStackOptions = [
   { title: 'Tailwind CSS', value: 'tailwindcss' },
   { title: 'Redux', value: 'redux' },
   { title: 'GraphQL', value: 'graphql' },
+  { title: 'MUI', value: 'mui' },
 
   // Backend & Databases
   { title: 'Express', value: 'express' },
@@ -41,6 +42,10 @@ export const techStackOptions = [
   { title: 'Supabase', value: 'supabase' },
   { title: 'Firebase', value: 'firebase' },
   { title: 'Sanity', value: 'sanity' },
+
+  // AI-Assisted Engineering
+  { title: 'Claude Code', value: 'claudecode' },
+  { title: 'MCP', value: 'mcp' },
 
   // Testing & CI/CD
   { title: 'Jest', value: 'jest' },
